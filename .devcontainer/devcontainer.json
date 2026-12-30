@@ -3,7 +3,7 @@
     "name": "pyHelloWorld2",
 
     "dockerComposeFile": "compose.yaml",
-    "service": "flaskHelloWorld",
+    "service": "flaskhelloworld",
 
     "initializeCommand": "echo \"USERNAME=$USER\nUSER_UID=$(id --user $USER)\nUSER_GID=$(id --group $USER)\n\" > .devcontainer/.env",
 

@@ -3,7 +3,7 @@
 services:
 
   # development container
-  flaskHelloWorld:
+  flaskhelloworld:
 
     # build from the local dockerfile
     build:
