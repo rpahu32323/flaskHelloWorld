@@ -9,7 +9,6 @@
 
     "workspaceFolder": "/workspace/flaskHelloWorld",
     "postCreateCommand": "python -m pip install --upgrade --editable .",
-    "forwardPorts": [5000],
     
     "customizations": {
 
