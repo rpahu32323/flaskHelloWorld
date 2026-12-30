@@ -1,0 +1,24 @@
+
+{
+    "name": "pyHelloWorld2",
+
+    "dockerComposeFile": "compose.yaml",
+    "service": "flaskHelloWorld",
+
+    "initializeCommand": "echo \"USERNAME=$USER\nUSER_UID=$(id --user $USER)\nUSER_GID=$(id --group $USER)\n\" > .devcontainer/.env",
+
+    "workspaceFolder": "/workspace/flaskHelloWorld",
+    "postCreateCommand": "python -m pip install --upgrade --editable .",
+    "forwardPorts": [5000],
+    
+    "customizations": {
+
+        "vscode": {
+            "extensions": [
+                "Bubulus.copilot-inline-toggle",
+                "ms-python.python",
+                "tombi-toml.tombi"
+            ]
+        }
+    }
+}

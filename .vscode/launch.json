@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Flask Hello World",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "flask_hello_world.app",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "FLASK_DEBUG": "1"
+            },
+            "justMyCode": true
+        }
+    ]
+}
